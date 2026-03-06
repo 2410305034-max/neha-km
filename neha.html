@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CAREBEAUTY | Pure Skincare for Glowing Skin</title>
+    <meta name="description"
+        content="Discover CAREBEAUTY, your destination for sustainable, effective, and clean skincare products. Reveal your natural radiance.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Outfit:wght@300;400;600&display=swap"
+        rel="stylesheet">
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <!-- Navigation -->
+    <nav id="main-nav">
+        <div class="nav-container">
+            <div class="logo">
+                <a href="#">CARE<span>BEAUTY</span></a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#quiz" class="quiz-trigger">Skin Quiz</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button class="icon-btn" id="search-btn"><span class="icon">🔍</span></button>
+                <button class="icon-btn" id="cart-btn"><span class="icon">🛒</span></button>
+                <button class="menu-toggle" id="menu-toggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Overlay -->
+    <div class="mobile-menu" id="mobile-menu">
+        <button class="close-menu" id="close-menu">&times;</button>
+        <ul class="mobile-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#shop">Shop All</a></li>
+            <li><a href="#about">Our Story</a></li>
+            <li><a href="#quiz" class="quiz-trigger">Skin Quiz</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <div class="mobile-footer">
+            <p>hello@carebeauty.com</p>
+            <div class="social-links">
+                <a href="#">Fb</a>
+                <a href="#">Ig</a>
+                <a href="#">Yt</a>
+            </div>
+        </div>
+    </div>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="reveal">Nature's Secret to <span>Radiant Skin</span></h1>
+                <p class="reveal-delay-1">Deeply nourishing skincare formulated with pure botanical extracts and
+                    clinical precision.</p>
+                <div class="hero-btns reveal-delay-2">
+                    <a href="#shop" class="btn btn-primary">Shop Collection</a>
+                    <a href="#quiz" class="btn btn-secondary">Take Skin Quiz</a>
+                </div>
+            </div>
+            <div class="hero-image parallax-img">
+                <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&q=80&w=1000"
+                    alt="CAREBEAUTY Luxury Serum" id="hero-img-main">
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <section class="stats">
+            <div class="stat-item">
+                <h3>98%</h3>
+                <p>Natural Ingredients</p>
+            </div>
+            <div class="stat-item">
+                <h3>100k+</h3>
+                <p>Happy Customers</p>
+            </div>
+            <div class="stat-item">
+                <h3>Cruelty</h3>
+                <p>Free & Vegan</p>
+            </div>
+        </section>
+
+        <!-- Best Sellers -->
+        <section id="shop" class="products">
+            <div class="section-header">
+                <span class="subtitle">Curated Essentials</span>
+                <h2>Best Sellers</h2>
+                <p>The core of every glowing skincare routine.</p>
+            </div>
+            <div class="product-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&q=80&w=600"
+                            alt="Botanical Cleanser">
+                        <span class="tag">New</span>
+                        <div class="product-overlay">
+                            <button class="add-to-cart">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Botanical Cleanser</h3>
+                        <p class="price">$28.00</p>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&q=80&w=600"
+                            alt="Glow Serum">
+                        <span class="tag">Popular</span>
+                        <div class="product-overlay">
+                            <button class="add-to-cart">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Luminance Glow Serum</h3>
+                        <p class="price">$45.00</p>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1612817288484-6f916006741a?auto=format&fit=crop&q=80&w=600"
+                            alt="Night Repair Cream">
+                        <div class="product-overlay">
+                            <button class="add-to-cart">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Night Repair Cream</h3>
+                        <p class="price">$36.00</p>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1594125350485-3bb88ad8e03e?auto=format&fit=crop&q=80&w=600"
+                            alt="Rose Water Mist">
+                        <div class="product-overlay">
+                            <button class="add-to-cart">Quick Add</button>
+                        </div>
+                    </div>
+                    <div class="product-info">
+                        <h3>Revitalizing Mist</h3>
+                        <p class="price">$22.00</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about">
+            <div class="about-container">
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&q=80&w=800"
+                        alt="Nature inspired skincare">
+                </div>
+                <div class="about-content">
+                    <span class="subtitle">Our Philosophy</span>
+                    <h2>Clean Beauty, Real Results</h2>
+                    <p>At CAREBEAUTY, we believe that skincare should be a ritual of self-love. Our formulations are
+                        crafted with the highest quality botanical extracts, ethically sourced and backed by
+                        dermatological science.</p>
+                    <ul class="check-list">
+                        <li>Dermatologist Tested</li>
+                        <li>Sulfate & Paraben Free</li>
+                        <li>Environmentally Conscious</li>
+                    </ul>
+                    <a href="#" class="btn btn-outline">Read Our Story</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter -->
+        <section class="newsletter">
+            <div class="newsletter-card">
+                <h2>Join the Glow Club</h2>
+                <p>Subscribe for skincare tips, early access to launches, and 15% off your first order.</p>
+                <form class="newsletter-form">
+                    <input type="email" placeholder="Your email address" required>
+                    <button type="submit" class="btn btn-primary">Subscribe</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <div class="logo">
+                    <a href="#">CARE<span>BEAUTY</span></a>
+                </div>
+                <p>Sustainable skincare for every skin type. Crafted with love for you and the planet.</p>
+                <div class="social-links">
+                    <a href="#">Fb</a>
+                    <a href="#">Ig</a>
+                    <a href="#">Yt</a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <h4>Shop</h4>
+                <ul>
+                    <li><a href="#">Cleansers</a></li>
+                    <li><a href="#">Serums</a></li>
+                    <li><a href="#">Moisturizers</a></li>
+                    <li><a href="#">Sun Protection</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Help</h4>
+                <ul>
+                    <li><a href="#">Shipping</a></li>
+                    <li><a href="#">Returns</a></li>
+                    <li><a href="#">FAQ</a></li>
+                    <li><a href="#">Contact Us</a></li>
+                </ul>
+            </div>
+            <div class="footer-contact">
+                <h4>Newsletter</h4>
+                <p>Get the latest updates on skincare and beauty.</p>
+                <div class="contact-info">
+                    <p>hello@carebeauty.com</p>
+                    <p>1-800-GLOW-UP</p>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 CAREBEAUTY. All rights reserved.</p>
+            <div class="footer-legal">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Skin Quiz Modal -->
+    <div class="modal" id="quiz-modal">
+        <div class="modal-content">
+            <button class="close-modal" id="close-quiz">&times;</button>
+            <div class="quiz-container" id="quiz-step-1">
+                <span class="step-indicator">Step 1 of 3</span>
+                <h2>What is your primary skin concern?</h2>
+                <div class="quiz-options">
+                    <button class="quiz-opt" data-concern="dry">Dryness & Flaking</button>
+                    <button class="quiz-opt" data-concern="oily">Oiliness & Acne</button>
+                    <button class="quiz-opt" data-concern="aging">Fine Lines & Aging</button>
+                    <button class="quiz-opt" data-concern="sensitive">Sensitivity & Redness</button>
+                </div>
+            </div>
+            <div class="quiz-container hidden" id="quiz-step-2">
+                <span class="step-indicator">Step 2 of 3</span>
+                <h2>How would you describe your skin type?</h2>
+                <div class="quiz-options">
+                    <button class="quiz-opt" data-type="dry">Dry</button>
+                    <button class="quiz-opt" data-type="oily">Oily</button>
+                    <button class="quiz-opt" data-type="combination">Combination</button>
+                    <button class="quiz-opt" data-type="normal">Normal</button>
+                </div>
+            </div>
+            <div class="quiz-container hidden" id="quiz-result">
+                <h2>Your Personalized Routine</h2>
+                <div class="result-box">
+                    <p id="routine-text">Based on your skin, we recommend the <strong>Luminance Glow Set</strong>.</p>
+                    <a href="#shop" class="btn btn-primary">Shop Your Routine</a>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
